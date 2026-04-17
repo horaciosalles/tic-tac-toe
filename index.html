@@ -1,0 +1,254 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+  <meta name="viewport" content="width=800">
+  <title>~~*~~ TIC TAC TOE EXTREME!! ~~*~~ by CoolDude2000</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stars-bg"></div>
+
+  <!-- SITE HEADER -->
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" class="header-table">
+    <tr>
+      <td align="center">
+        <marquee behavior="scroll" direction="left" scrollamount="3" class="top-marquee">
+          &nbsp;&#9733; WELCOME TO THE COOLEST TIC-TAC-TOE PAGE ON THE INTERNET &#9733;&nbsp;
+          &nbsp;&#9733; MADE WITH MS FRONTPAGE 98 &#9733;&nbsp;
+          &nbsp;&#9733; BEST VIEWED IN NETSCAPE NAVIGATOR 4.0 AT 800x600 &#9733;&nbsp;
+          &nbsp;&#9733; FREE JAVA APPLETS &#9733;&nbsp;
+          &nbsp;&#9733; NO FRAMES REQUIRED &#9733;&nbsp;
+        </marquee>
+      </td>
+    </tr>
+  </table>
+
+  <!-- MAIN TITLE -->
+  <div id="title-zone">
+    <div id="flame-title">
+      <span class="title-char t1">T</span><span class="title-char t2">I</span><span class="title-char t3">C</span>
+      <span class="title-space">&nbsp;</span>
+      <span class="title-char t4">T</span><span class="title-char t5">A</span><span class="title-char t6">C</span>
+      <span class="title-space">&nbsp;</span>
+      <span class="title-char t7">T</span><span class="title-char t8">O</span><span class="title-char t9">E</span>
+    </div>
+    <div id="subtitle">
+      <span class="blink">*** EXTREME EDITION v2.0 ***</span>
+    </div>
+    <div class="rainbow-bar"></div>
+  </div>
+
+  <!-- UNDER CONSTRUCTION WARNING -->
+  <div id="construction-banner">
+    <span class="construction-icon">&#9888;</span>
+    <span class="blink-fast">THIS PAGE IS UNDER CONSTRUCTION!!</span>
+    <span class="construction-icon">&#9888;</span>
+    &nbsp;&nbsp;
+    <span style="color:#ffff00">Last Updated: 11/14/1998</span>
+  </div>
+
+  <!-- MAIN LAYOUT TABLE -->
+  <table id="main-table" width="800" cellpadding="8" cellspacing="4" align="center">
+    <tr>
+      <!-- LEFT SIDEBAR -->
+      <td valign="top" width="180" id="left-sidebar">
+        <div class="sidebar-box">
+          <div class="sidebar-title">&#9660; NAVIGATION &#9660;</div>
+          <div class="sidebar-links">
+            <a href="#" class="sidebar-link">&#9658; Play Game</a><br>
+            <a href="#" class="sidebar-link">&#9658; High Scores</a><br>
+            <a href="#" class="sidebar-link">&#9658; My Guestbook</a><br>
+            <a href="#" class="sidebar-link">&#9658; About Me</a><br>
+            <a href="#" class="sidebar-link">&#9658; My Links</a><br>
+            <a href="#" class="sidebar-link">&#9658; Cool Pics!!</a><br>
+            <a href="#" class="sidebar-link">&#9658; Web Ring</a>
+          </div>
+        </div>
+
+        <div class="sidebar-box" style="margin-top:12px">
+          <div class="sidebar-title">&#9660; STATS &#9660;</div>
+          <div style="text-align:center; font-family:'Comic Sans MS',cursive; font-size:11px; color:#00ff00; padding:6px;">
+            <div>Visitors:</div>
+            <div id="visitor-counter" class="counter-display">001337</div>
+            <div style="font-size:9px; color:#ffff00; margin-top:4px;">You are visitor #1,337!</div>
+          </div>
+        </div>
+
+        <div class="sidebar-box" style="margin-top:12px">
+          <div class="sidebar-title">&#9660; SCORE BOARD &#9660;</div>
+          <div id="scoreboard">
+            <div class="score-row">
+              <span class="score-x">X</span>
+              <span class="score-label">Player 1</span>
+              <span class="score-val" id="score-x">0</span>
+            </div>
+            <div class="score-row">
+              <span class="score-o">O</span>
+              <span class="score-label">Player 2</span>
+              <span class="score-val" id="score-o">0</span>
+            </div>
+            <div class="score-row">
+              <span class="score-tie">~</span>
+              <span class="score-label">Draws</span>
+              <span class="score-val" id="score-tie">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-box" style="margin-top:12px">
+          <div class="sidebar-title">&#9660; BADGES &#9660;</div>
+          <div style="text-align:center; padding:6px;">
+            <div class="badge netscape-badge">Netscape<br>Now!</div>
+            <div class="badge ie-badge" style="margin-top:6px;">IE 4.0<br>Compatible</div>
+            <div class="badge java-badge" style="margin-top:6px;">Java<br>Powered!</div>
+          </div>
+        </div>
+      </td>
+
+      <!-- CENTER: THE GAME -->
+      <td valign="top" id="game-area">
+        <div id="game-container">
+
+          <!-- PLAYER INDICATOR -->
+          <div id="status-bar">
+            <table width="100%" cellpadding="0" cellspacing="0"><tr>
+              <td align="left" width="33%">
+                <div class="player-indicator" id="p1-indicator">
+                  <span class="x-symbol">X</span> PLAYER 1
+                </div>
+              </td>
+              <td align="center" width="33%">
+                <div id="turn-display">
+                  <span class="blink" id="turn-text">YOUR TURN!!</span>
+                </div>
+              </td>
+              <td align="right" width="33%">
+                <div class="player-indicator" id="p2-indicator" style="text-align:right;">
+                  PLAYER 2 <span class="o-symbol">O</span>
+                </div>
+              </td>
+            </tr></table>
+          </div>
+
+          <!-- THE BOARD -->
+          <div id="board-wrapper">
+            <div id="board">
+              <div class="cell" id="c0" onclick="handleClick(0)"></div>
+              <div class="cell" id="c1" onclick="handleClick(1)"></div>
+              <div class="cell" id="c2" onclick="handleClick(2)"></div>
+              <div class="cell" id="c3" onclick="handleClick(3)"></div>
+              <div class="cell" id="c4" onclick="handleClick(4)"></div>
+              <div class="cell" id="c5" onclick="handleClick(5)"></div>
+              <div class="cell" id="c6" onclick="handleClick(6)"></div>
+              <div class="cell" id="c7" onclick="handleClick(7)"></div>
+              <div class="cell" id="c8" onclick="handleClick(8)"></div>
+            </div>
+          </div>
+
+          <!-- RESULT OVERLAY -->
+          <div id="result-overlay" class="hidden">
+            <div id="result-box">
+              <div id="result-title"></div>
+              <div id="result-subtitle"></div>
+              <button class="retro-btn big-btn" onclick="resetGame()">&#9654; PLAY AGAIN!!</button>
+            </div>
+          </div>
+
+          <!-- CONTROLS -->
+          <div id="controls">
+            <button class="retro-btn" onclick="resetGame()">&#9632; NEW GAME</button>
+            <button class="retro-btn" onclick="resetScores()">&#9650; RESET SCORES</button>
+            <button class="retro-btn" id="cpu-toggle" onclick="toggleCPU()">&#9670; VS COMPUTER: OFF</button>
+          </div>
+
+          <!-- CURRENT PLAYER STATUS -->
+          <div id="current-player-bar">
+            <span id="current-player-text">&#9658; Player <span id="current-player-name" class="current-player-x">1 (X)</span> goes first!!</span>
+          </div>
+
+        </div>
+      </td>
+
+      <!-- RIGHT SIDEBAR -->
+      <td valign="top" width="180" id="right-sidebar">
+        <div class="sidebar-box">
+          <div class="sidebar-title">&#9660; HOW 2 PLAY &#9660;</div>
+          <div style="font-family:'Comic Sans MS',cursive; font-size:11px; color:#00ffff; padding:6px; line-height:1.7;">
+            1. Click a square<br>
+            2. X and O take turns<br>
+            3. Get 3 in a row!<br>
+            4. Win!! :-D<br>
+            <br>
+            <span style="color:#ff00ff">TIP: Middle square = POWER MOVE!!</span>
+          </div>
+        </div>
+
+        <div class="sidebar-box" style="margin-top:12px">
+          <div class="sidebar-title">&#9660; TRIVIA &#9660;</div>
+          <div style="font-family:'Comic Sans MS',cursive; font-size:10px; color:#ffff00; padding:6px; line-height:1.6;">
+            Did u know?? Tic-Tac-Toe is <span style="color:#ff69b4">OVER 3000 YEARS</span> old!! It was played by ancient Egyptians!! <span style="color:#00ff00">KEWL!!</span>
+          </div>
+        </div>
+
+        <div class="sidebar-box" style="margin-top:12px">
+          <div class="sidebar-title">&#9660; COOL LINKS &#9660;</div>
+          <div style="font-family:'Comic Sans MS',cursive; font-size:11px; padding:6px; line-height:1.8;">
+            <a href="#" class="sidebar-link">&#9829; Geocities</a><br>
+            <a href="#" class="sidebar-link">&#9829; Tripod</a><br>
+            <a href="#" class="sidebar-link">&#9829; AltaVista</a><br>
+            <a href="#" class="sidebar-link">&#9829; ICQ Me!!</a><br>
+            <a href="#" class="sidebar-link">&#9829; Napster</a><br>
+            <a href="#" class="sidebar-link">&#9829; Ask Jeeves</a>
+          </div>
+        </div>
+
+        <div class="sidebar-box" style="margin-top:12px">
+          <div class="sidebar-title">&#9660; GUESTBOOK &#9660;</div>
+          <div style="font-family:'Comic Sans MS',cursive; font-size:10px; color:#00ff00; padding:6px; line-height:1.6;">
+            <span style="color:#ff69b4">XxXSniper99XxX</span> says:<br>
+            "omg this game r0x0rz!!! gg"<br>
+            <br>
+            <span style="color:#ff69b4">KewlKat2000</span> says:<br>
+            "gr8 site!! adding 2 favs!!"<br>
+            <br>
+            <span style="color:#ff69b4">D4rknessZone</span> says:<br>
+            "lol i pwned da computer"
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- BOTTOM MARQUEE -->
+  <table width="100%" cellpadding="0" cellspacing="0" class="header-table" style="margin-top:8px;">
+    <tr>
+      <td align="center">
+        <marquee behavior="alternate" direction="right" scrollamount="2" class="bottom-marquee">
+          &nbsp;&#9670; Sign my guestbook!! &#9670; Email me!! &#9670; Add me on ICQ: 12345678 &#9670; AIM: CoolDude2000 &#9670; No stealing my HTML!! &#9670; Copyright &copy; 1998 CoolDude2000 Productions &#9670;&nbsp;
+        </marquee>
+      </td>
+    </tr>
+  </table>
+
+  <!-- FOOTER -->
+  <div id="footer">
+    <div id="webring">
+      <span style="color:#aaa; font-size:10px;">[ Web Ring: Retro Games Fans ]</span>
+      &nbsp;
+      <a href="#" class="ring-link">&laquo; Prev</a>
+      &nbsp;
+      <a href="#" class="ring-link">&#8226; List &#8226;</a>
+      &nbsp;
+      <a href="#" class="ring-link">Next &raquo;</a>
+    </div>
+    <div id="footer-line2">
+      <span class="blink" style="color:#ff0000; font-size:10px;">&#9888; GEOCITIES FREE HOSTING &#9888;</span>
+      &nbsp;&nbsp;
+      <span style="color:#888; font-size:10px;">Made with &#9829; and Notepad.exe</span>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
